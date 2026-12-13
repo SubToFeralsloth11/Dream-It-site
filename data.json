@@ -8,9 +8,9 @@
   },
   "updated": "2026-12-13",
   "milestone": {
-    "name": "Milestone 1: the whole game loop",
-    "status": "Playable end to end",
-    "next": "Milestone 2: building helpers and polish"
+    "name": "Milestone 2: UI, menus and the small things",
+    "status": "Playable end to end, with real menus",
+    "next": "Milestone 3: building feel, vehicle tuning, more test-site life"
   },
   "areas": [
     {
@@ -25,8 +25,8 @@
     },
     {
       "name": "Tools",
-      "percent": 80,
-      "status": "Grabber, hammer, drill, torch, saw, crowbar, paint and wrench in; hammer feel needs work."
+      "percent": 84,
+      "status": "All 8 tools in; grabber gained Q grid snap with an amber ghost preview."
     },
     {
       "name": "Ordering & delivery",
@@ -50,8 +50,8 @@
     },
     {
       "name": "Models & art",
-      "percent": 70,
-      "status": "89 low-poly modelz models plus generated stock meshes; more variety planned."
+      "percent": 74,
+      "status": "90 low-poly modelz models incl. the 3D Dream It logo; desert colours and lighting retuned."
     },
     {
       "name": "Sound",
@@ -60,16 +60,41 @@
     },
     {
       "name": "UI & menus",
-      "percent": 35,
-      "status": "Functional HUD and terminal; menus, settings and polish still to do."
+      "percent": 80,
+      "status": "Loading screen, title, pause, settings, controls, test-site picker, icon hotbar, keycap hints, gauges."
     },
     {
       "name": "Dev site",
-      "percent": 60,
-      "status": "This tracker: progress, tasks, gallery, changelog and parts catalog."
+      "percent": 75,
+      "status": "This tracker, now with the real logo and menu screenshots."
     }
   ],
   "tasks": [
+    {
+      "title": "UI overhaul: loading screen, title, pause, settings, controls",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Test-site picker cards and teleport transition cards",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "3D Dream It logo + Chakra Petch font everywhere",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "HUD: icon hotbar, keycap hints, target card, speedometer, alerts",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Q grid snap + ghost preview, camera shake, 'IT'S ALIVE!' banner",
+      "status": "done",
+      "date": "2026-12-13"
+    },
     {
       "title": "Garage scene, workbench and machine corner",
       "status": "done",
@@ -126,17 +151,52 @@
       "date": "2026-12-13"
     },
     {
-      "title": "Snap grid with ghost preview for houses",
+      "title": "Wall/roof helpers for houses (face snapping)",
       "status": "next",
       "date": "2026-12-20"
     },
     {
-      "title": "Main menu, settings and HUD polish",
+      "title": "Test-site challenges: lap timer, jump distance, flight time",
       "status": "next",
       "date": "2026-12-20"
     }
   ],
   "screenshots": [
+    {
+      "file": "screenshots/title.png",
+      "title": "Title screen",
+      "caption": "The title menu over a slow cinematic orbit of the garage, with the faceted 3D Dream It logo on the back wall."
+    },
+    {
+      "file": "screenshots/loading.png",
+      "title": "Loading screen",
+      "caption": "Low-poly triangle backdrop, the logo, a spinning hex-nut emblem, live build steps and rotating tips."
+    },
+    {
+      "file": "screenshots/test_menu.png",
+      "title": "Test-site picker",
+      "caption": "Four destination cards with previews, 'best for' tags and a list of the builds coming with you."
+    },
+    {
+      "file": "screenshots/pause.png",
+      "title": "Pause menu",
+      "caption": "Resume, controls, settings, save and load, with the game paused behind a dark side shade."
+    },
+    {
+      "file": "screenshots/drive_hud.png",
+      "title": "Driving HUD",
+      "caption": "In the seat: hexagonal speedometer, altitude, throttle bar and keycap driving hints."
+    },
+    {
+      "file": "screenshots/terminal.png",
+      "title": "Order terminal close-up",
+      "caption": "The in-world touch screen with the logo header, category tabs and rendered part cards."
+    },
+    {
+      "file": "screenshots/hub.png",
+      "title": "Test site hub",
+      "caption": "The central spawn pad with signs pointing to the race track, runway and beach."
+    },
     {
       "file": "screenshots/garage_wide.png",
       "title": "The garage",
@@ -199,6 +259,23 @@
     }
   ],
   "changelog": [
+    {
+      "title": "Milestone 2: UI overhaul and all the small things",
+      "date": "2026-12-13",
+      "body": [
+        "Dream It now has a real face. A faceted 3D logo (a steel hex nut with a glowing amber spark next to the DREAM IT wordmark) hangs on the garage wall and heads every screen, and the whole game uses Chakra Petch, an angular font that matches the low-poly art. The game boots into a loading screen with a shimmering triangle backdrop, a spinning hex-nut emblem, a cut-corner progress bar that reports each build step, and rotating tips. Then a title menu fades in over a slow fly-by of the garage, and pressing New Garage or Continue glides the camera straight into your eyes.",
+        "Every menu shares one look: slanted panels with cut corners, buttons that slide out on hover with a tick sound, and drawn keycaps and mouse glyphs instead of plain text. There is a pause menu, a settings screen (sensitivity, field of view, volume, fullscreen, shadows, FPS counter, all saved) and a controls screen grouped by moving, grabbing, building and driving. The TEST button opens a site picker with four big cards (race track, runway, beach, open desert), each with a preview image, a colour stripe, 'best for' tags and a line listing the builds coming with you. Travelling shows a full-screen destination card with a progress bar and a tip.",
+        "The HUD was rebuilt: a tick crosshair that turns cyan with a hex ring on usable things, an amber hold-progress ring, a target card showing the part's rendered icon with its mass and heat, keycap prompts, an icon hotbar that pops when you switch, keycap tool hints, a mode badge (GARAGE, ZERO-G BUILD, TEST SITE), a big ZERO-G ENGAGED banner, notifications with severity icons (errors shake and flash the screen edges), and a hexagonal speedometer when you drive. Smaller touches: camera shake on hammer blows, joins, deliveries and crashes; an 'IT'S ALIVE!' banner the first time a build gets a seat and something that moves it; workshop sign boards with glowing strips; and Q on the beam grabber for a 5 cm grid and 15° snap with an amber ghost showing exactly where the part will land, which makes square houses easy."
+      ],
+      "screenshots": [
+        "screenshots/title.png",
+        "screenshots/loading.png",
+        "screenshots/test_menu.png",
+        "screenshots/drive_hud.png",
+        "screenshots/pause.png",
+        "screenshots/terminal.png"
+      ]
+    },
     {
       "title": "Milestone 1: the whole game loop",
       "date": "2026-12-13",
@@ -665,14 +742,22 @@
         "text": "Planes stall or flip too easily and boats feel floaty; lift, drag and buoyancy need tuning."
       },
       {
-        "title": "UI polish",
-        "text": "The HUD, terminal and menus work but feel placeholder next to the art; there is no settings menu yet."
+        "title": "UI polish (mostly done in milestone 2)",
+        "text": "Menus, settings, HUD and transitions are in. Still missing per the latest review: key rebinding, animated previews on the test-site cards, and severity-specific sounds."
+      },
+      {
+        "title": "Living logo",
+        "text": "The wall logo could pulse its spark when a build comes alive or flicker during the gravity switch, tying the brand into the world."
       }
     ],
     "suggestions": [
       {
-        "title": "Snap-grid ghost preview",
-        "text": "Show a translucent ghost of the held part snapped to a grid or to nearby edges before you let go."
+        "title": "Snap-grid ghost preview (shipped: hold Q)",
+        "text": "Shipped as a 5 cm grid + 15° snap with an amber ghost. Next: snapping to nearby edges and faces."
+      },
+      {
+        "title": "Last-session card",
+        "text": "Shipped on the title screen: a line summarising your saved garage. Could grow into a picture of your biggest build."
       },
       {
         "title": "Joint stress overlay",
