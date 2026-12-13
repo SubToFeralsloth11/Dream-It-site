@@ -8,9 +8,9 @@
   },
   "updated": "2026-12-13",
   "milestone": {
-    "name": "Milestone 2: UI, menus and the small things",
-    "status": "Playable end to end, with real menus",
-    "next": "Milestone 3: building feel, vehicle tuning, more test-site life"
+    "name": "Milestone 3: flying, sailing and workshop jobs",
+    "status": "Planes take off, boats self-right, a guided job list teaches the loop",
+    "next": "Hinges and pivots, joint strength, lap timers and more test-site life"
   },
   "areas": [
     {
@@ -40,13 +40,13 @@
     },
     {
       "name": "Physics & vehicles",
-      "percent": 70,
-      "status": "Wheels, thrusters, rotors and floats drive builds; planes and boats need tuning."
+      "percent": 82,
+      "status": "Cars, drones, boats and planes all pass automated drive/fly/sail tests; hinges and joint strength next."
     },
     {
       "name": "Test site",
-      "percent": 65,
-      "status": "Desert site with track, runway and beach; needs more props and challenges."
+      "percent": 72,
+      "status": "Track, runway, beach and hub; drive/fly/sail jobs tracked; lap timers next."
     },
     {
       "name": "Models & art",
@@ -70,6 +70,26 @@
     }
   ],
   "tasks": [
+    {
+      "title": "Workshop jobs: 11-step guided checklist with banners",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Boats self-right (octant buoyancy) and motor 29 m in 5 s",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Planes take off: control surfaces fixed, more wing lift",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Living wall logo: flicker on gravity switch, flare on success",
+      "status": "done",
+      "date": "2026-12-13"
+    },
     {
       "title": "UI overhaul: loading screen, title, pause, settings, controls",
       "status": "done",
@@ -141,9 +161,9 @@
       "date": "2026-12-13"
     },
     {
-      "title": "Plane and boat handling tuning",
-      "status": "in progress",
-      "date": "2026-12-13"
+      "title": "Hinges, pivots and joint strength (builds that can break)",
+      "status": "next",
+      "date": "2026-12-20"
     },
     {
       "title": "Hammer feel: impact, recoil and nail sink",
@@ -259,6 +279,20 @@
     }
   ],
   "changelog": [
+    {
+      "title": "Milestone 3: planes fly, boats float upright, and the game teaches itself",
+      "date": "2026-12-13",
+      "body": [
+        "Vehicles got a proper tuning pass backed by automated tests. Buoyancy is now measured at eight points on every part instead of one, so a hull that tips over pushes harder on its low side and rolls back upright, and a rowboat with an outboard now crosses 29 m of sea in five seconds without capsizing. The elevator and aileron flaps were deflecting the wrong way; they now pitch and roll correctly, and wings carry more built-in lift, so a plank-bodied plane with a big wing, a propeller and a tail fin rolls down the runway, rotates on the arrow key and climbs past 70 m. Every one of these is checked by the headless test run (34 checks: zero-g, ordering, joining, sawing, cutters, bending, grid snap, car, drone, boat, plane, save/load).",
+        "New players now get a guide: WORKSHOP JOBS sits under the mode badge and walks through the whole loop in eleven steps, from ordering a first part and switching on zero-g, through nailing, cutting and bending, to building something with a seat that moves and taking it to the test site, then driving 100 m, flying 20 m up and sailing 50 m. Each finished job pops a JOB DONE banner and the big wall logo flares amber; press J to see the full list, and it is saved with your garage. The logo also flickers like a power stutter whenever gravity switches."
+      ],
+      "screenshots": [
+        "screenshots/workbench.png",
+        "screenshots/grab_beam.png",
+        "screenshots/runway.png",
+        "screenshots/beach.png"
+      ]
+    },
     {
       "title": "Milestone 2: UI overhaul and all the small things",
       "date": "2026-12-13",
