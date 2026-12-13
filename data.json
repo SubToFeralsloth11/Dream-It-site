@@ -1,0 +1,695 @@
+{
+  "project": {
+    "name": "Dream It",
+    "tagline": "A first-person, zero-gravity engineering sandbox. Order parts, float them into place, nail, weld and bend them, then drive what you dreamed.",
+    "repo": "https://github.com/SubToFeralsloth11/Dream-It",
+    "siteRepo": "https://github.com/SubToFeralsloth11/Dream-It-site",
+    "engine": "Godot 4"
+  },
+  "updated": "2026-12-13",
+  "milestone": {
+    "name": "Milestone 1: the whole game loop",
+    "status": "Playable end to end",
+    "next": "Milestone 2: building helpers and polish"
+  },
+  "areas": [
+    {
+      "name": "Garage & world",
+      "percent": 80,
+      "status": "Garage, workbench, terminal and machine corner built; lighting pass pending."
+    },
+    {
+      "name": "Zero-G & movement",
+      "percent": 85,
+      "status": "Walk, jump, zero-G float with blue haze in build mode all working."
+    },
+    {
+      "name": "Tools",
+      "percent": 80,
+      "status": "Grabber, hammer, drill, torch, saw, crowbar, paint and wrench in; hammer feel needs work."
+    },
+    {
+      "name": "Ordering & delivery",
+      "percent": 85,
+      "status": "Order terminal with full catalog; parts arrive through the delivery pipe."
+    },
+    {
+      "name": "Machines (cutters/forge)",
+      "percent": 75,
+      "status": "Cutters trim stock; forge heats metal and the anvil bends it."
+    },
+    {
+      "name": "Physics & vehicles",
+      "percent": 70,
+      "status": "Wheels, thrusters, rotors and floats drive builds; planes and boats need tuning."
+    },
+    {
+      "name": "Test site",
+      "percent": 65,
+      "status": "Desert site with track, runway and beach; needs more props and challenges."
+    },
+    {
+      "name": "Models & art",
+      "percent": 70,
+      "status": "89 low-poly modelz models plus generated stock meshes; more variety planned."
+    },
+    {
+      "name": "Sound",
+      "percent": 85,
+      "status": "100 SoundCraft sounds covering tools, footsteps, machines and engines."
+    },
+    {
+      "name": "UI & menus",
+      "percent": 35,
+      "status": "Functional HUD and terminal; menus, settings and polish still to do."
+    },
+    {
+      "name": "Dev site",
+      "percent": 60,
+      "status": "This tracker: progress, tasks, gallery, changelog and parts catalog."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Garage scene, workbench and machine corner",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Zero-G build mode with blue haze",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Beam grabber, hammer, drill, torch, saw, crowbar, paint, wrench",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Order terminal and delivery pipe",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Cutters, forge and anvil bending",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "70-part catalog with icons",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Desert test site: track, runway, beach",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "100 SoundCraft sound effects",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Dev tracker site on GitHub Pages",
+      "status": "done",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Plane and boat handling tuning",
+      "status": "in progress",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Hammer feel: impact, recoil and nail sink",
+      "status": "in progress",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Snap grid with ghost preview for houses",
+      "status": "next",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Main menu, settings and HUD polish",
+      "status": "next",
+      "date": "2026-12-20"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/garage_wide.png",
+      "title": "The garage",
+      "caption": "The full garage: concrete slab, roller door, workbench, order terminal and the machine corner, all in faceted low-poly."
+    },
+    {
+      "file": "screenshots/workbench.png",
+      "title": "Workbench and tools",
+      "caption": "The workbench with every tool laid out: grabber, hammer, drill, torch, saw, crowbar, paint gun and wrench."
+    },
+    {
+      "file": "screenshots/parts_lineup.png",
+      "title": "Parts line-up",
+      "caption": "A spread of orderable parts: timber, metal stock, wheels, engines, wings and decor straight from the catalog."
+    },
+    {
+      "file": "screenshots/zero_g.png",
+      "title": "Zero-G build mode",
+      "caption": "Build mode switches the garage to zero gravity under a blue haze, so parts float where you leave them."
+    },
+    {
+      "file": "screenshots/grab_beam.png",
+      "title": "Beam grabber",
+      "caption": "The grab beam holding a part in mid-air: pull it in, push it out and rotate it into place."
+    },
+    {
+      "file": "screenshots/hammer.png",
+      "title": "Hammer at work",
+      "caption": "Nailing timber together. Every joint the hammer makes is a real physics joint the vehicle depends on."
+    },
+    {
+      "file": "screenshots/forge.png",
+      "title": "Forge and anvil",
+      "caption": "Heating metal stock in the forge until it glows, ready to bend on the anvil."
+    },
+    {
+      "file": "screenshots/cutters.png",
+      "title": "Cutters",
+      "caption": "The cutting machines trimming stock to length; saws and benders work along each part's long axis."
+    },
+    {
+      "file": "screenshots/track.png",
+      "title": "Race track",
+      "caption": "Down on the desert test site track, where builds get driven for real."
+    },
+    {
+      "file": "screenshots/track_overview.png",
+      "title": "Track overview",
+      "caption": "The whole desert test site from above: loop track, runway and beach in one map."
+    },
+    {
+      "file": "screenshots/runway.png",
+      "title": "Runway",
+      "caption": "The runway for planes, jets and anything with wings and enough thrust."
+    },
+    {
+      "file": "screenshots/beach.png",
+      "title": "Beach",
+      "caption": "The beach and water, for testing boats, pontoons and anything that floats."
+    }
+  ],
+  "changelog": [
+    {
+      "title": "Milestone 1: the whole game loop",
+      "date": "2026-12-13",
+      "body": [
+        "Dream It is playable end to end. You start in a faceted low-poly garage with a workbench, an order terminal and a machine corner. Switch to build mode and gravity switches off: the room fills with a soft blue haze and every part floats where you leave it. The beam grabber pulls parts in, pushes them out and spins them into place, and the full tool set is in: hammer, drill, torch, saw, crowbar, paint gun and wrench. Each one makes real physics joints, cuts or finishes.",
+        "Parts come from the order terminal, which lists all 70 catalog items from pine planks to jet engines, and they drop in through the delivery pipe. Stock can be trimmed in the cutters, or heated in the forge and bent on the anvil into brackets, hoops and roll cages. Wheels, thrusters, propellers, rotors, hover fans and floats all drive the vehicle physics, so whatever you build actually moves.",
+        "Finished builds go out to the desert test site, which has a race track, a runway and a beach with water for boats. The world is built from 89 low-poly modelz models plus generated stock meshes, and 100 SoundCraft sound effects cover footsteps, tools, machines and engines."
+      ],
+      "screenshots": [
+        "screenshots/garage_wide.png",
+        "screenshots/zero_g.png",
+        "screenshots/grab_beam.png",
+        "screenshots/forge.png",
+        "screenshots/track_overview.png",
+        "screenshots/beach.png"
+      ]
+    }
+  ],
+  "categories": {
+    "Wood": "#d8a25a",
+    "Metal": "#9fb2c4",
+    "Materials": "#8fd1c0",
+    "Propulsion": "#ff7a45",
+    "Wheels": "#c9c9c9",
+    "Aero & Water": "#63b4ff",
+    "Controls": "#ffd24a",
+    "Decor": "#e486c4"
+  },
+  "parts": [
+    {
+      "id": "plank",
+      "name": "Pine Plank",
+      "cat": "Wood",
+      "desc": "The bread and butter of building. Nail it, screw it, saw it."
+    },
+    {
+      "id": "plank_long",
+      "name": "Long Plank",
+      "cat": "Wood",
+      "desc": "Twice the plank. Great for decks, hulls and floors."
+    },
+    {
+      "id": "oak_beam",
+      "name": "Oak Beam",
+      "cat": "Wood",
+      "desc": "Strong square beam for frames and chassis rails."
+    },
+    {
+      "id": "batten",
+      "name": "Batten",
+      "cat": "Wood",
+      "desc": "Thin square stick for light frames and wing ribs."
+    },
+    {
+      "id": "plywood",
+      "name": "Plywood Sheet",
+      "cat": "Wood",
+      "desc": "Big flat sheet. Floors, walls, roofs, car bodies."
+    },
+    {
+      "id": "balsa",
+      "name": "Balsa Sheet",
+      "cat": "Wood",
+      "desc": "Feather-light wood for aircraft skins."
+    },
+    {
+      "id": "dowel",
+      "name": "Dowel Rod",
+      "cat": "Wood",
+      "desc": "Round wooden rod. Axles, railings, masts."
+    },
+    {
+      "id": "log",
+      "name": "Log",
+      "cat": "Wood",
+      "desc": "A whole log. Rafts, cabins, rolling fun."
+    },
+    {
+      "id": "wood_block",
+      "name": "Wood Block",
+      "cat": "Wood",
+      "desc": "Chunky cube for blocks, weights and supports."
+    },
+    {
+      "id": "wood_wedge",
+      "name": "Wood Wedge",
+      "cat": "Wood",
+      "desc": "Ramps, chocks and angled joints."
+    },
+    {
+      "id": "wood_disc",
+      "name": "Wood Disc",
+      "cat": "Wood",
+      "desc": "Round plywood disc. Tabletops, portholes, cogs."
+    },
+    {
+      "id": "stunt_ramp",
+      "name": "Stunt Ramp",
+      "cat": "Wood",
+      "desc": "Big plywood kicker ramp. Send it."
+    },
+    {
+      "id": "crate",
+      "name": "Wooden Crate",
+      "cat": "Wood",
+      "desc": "Sturdy slatted crate. Storage or cargo."
+    },
+    {
+      "id": "steel_sheet",
+      "name": "Steel Sheet",
+      "cat": "Metal",
+      "desc": "Heavy, tough plate. Weld it, bend it hot."
+    },
+    {
+      "id": "alu_sheet",
+      "name": "Aluminium Sheet",
+      "cat": "Metal",
+      "desc": "Light metal skin for planes and boats."
+    },
+    {
+      "id": "steel_bar",
+      "name": "Flat Bar",
+      "cat": "Metal",
+      "desc": "Flat steel strip. Heat it and bend brackets and hoops."
+    },
+    {
+      "id": "steel_rod",
+      "name": "Steel Rod",
+      "cat": "Metal",
+      "desc": "Round bar. Axles, roll cages, hooks."
+    },
+    {
+      "id": "square_tube",
+      "name": "Square Tube",
+      "cat": "Metal",
+      "desc": "Hollow box section. The go-to chassis rail."
+    },
+    {
+      "id": "i_beam",
+      "name": "I-Beam",
+      "cat": "Metal",
+      "desc": "Structural girder for serious frames."
+    },
+    {
+      "id": "steel_plate",
+      "name": "Armor Plate",
+      "cat": "Metal",
+      "desc": "Thick plate. Ballast, armor, bases."
+    },
+    {
+      "id": "copper_pipe",
+      "name": "Copper Pipe",
+      "cat": "Metal",
+      "desc": "Shiny pipe. Bend it into rails and exhausts."
+    },
+    {
+      "id": "corrugated",
+      "name": "Corrugated Sheet",
+      "cat": "Metal",
+      "desc": "Wavy roofing. Sheds, hangars, armor."
+    },
+    {
+      "id": "angle_iron",
+      "name": "Angle Iron",
+      "cat": "Metal",
+      "desc": "L-section. Corners, brackets, frames."
+    },
+    {
+      "id": "l_bracket",
+      "name": "L Bracket",
+      "cat": "Metal",
+      "desc": "Bolt-on corner bracket."
+    },
+    {
+      "id": "gear",
+      "name": "Big Gear",
+      "cat": "Metal",
+      "desc": "Spins when you drive. Pure machinery vibes."
+    },
+    {
+      "id": "barrel",
+      "name": "Oil Drum",
+      "cat": "Metal",
+      "desc": "Empty steel drum. It floats!"
+    },
+    {
+      "id": "glass_pane",
+      "name": "Glass Pane",
+      "cat": "Materials",
+      "desc": "Windows, windshields, canopies."
+    },
+    {
+      "id": "rubber_mat",
+      "name": "Rubber Mat",
+      "cat": "Materials",
+      "desc": "Grippy, bouncy mat. Bumpers and treads."
+    },
+    {
+      "id": "plastic_panel",
+      "name": "Plastic Panel",
+      "cat": "Materials",
+      "desc": "Light panel that takes paint beautifully."
+    },
+    {
+      "id": "foam_block",
+      "name": "Foam Block",
+      "cat": "Materials",
+      "desc": "Almost weightless. Insane flotation."
+    },
+    {
+      "id": "concrete_block",
+      "name": "Concrete Block",
+      "cat": "Materials",
+      "desc": "Heavy ballast. Lower that center of mass."
+    },
+    {
+      "id": "lead_weight",
+      "name": "Lead Weight",
+      "cat": "Materials",
+      "desc": "Tiny but very heavy. Balance your build."
+    },
+    {
+      "id": "canvas",
+      "name": "Canvas Sheet",
+      "cat": "Materials",
+      "desc": "Tough cloth. Sails, roofs, tents."
+    },
+    {
+      "id": "thruster",
+      "name": "Ion Thruster",
+      "cat": "Propulsion",
+      "desc": "Pushes forward when you hold W. Points where the nose points."
+    },
+    {
+      "id": "jet_engine",
+      "name": "Jet Engine",
+      "cat": "Propulsion",
+      "desc": "Turbofan. Huge thrust on W. Needs wings to be useful!"
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket Booster",
+      "cat": "Propulsion",
+      "desc": "Hold F for a massive burn. Please wear a helmet."
+    },
+    {
+      "id": "propeller",
+      "name": "Propeller",
+      "cat": "Propulsion",
+      "desc": "Prop with motor. Pulls forward on W. Planes and fan-boats."
+    },
+    {
+      "id": "heli_rotor",
+      "name": "Heli Rotor",
+      "cat": "Propulsion",
+      "desc": "Lift. Space climbs, Shift sinks, A/D yaws. It holds hover."
+    },
+    {
+      "id": "hover_fan",
+      "name": "Hover Fan",
+      "cat": "Propulsion",
+      "desc": "Ducted lift fan. Space up, Shift down, auto-hover."
+    },
+    {
+      "id": "boat_motor",
+      "name": "Outboard Motor",
+      "cat": "Propulsion",
+      "desc": "Only works with its prop in water. W go, A/D steer."
+    },
+    {
+      "id": "wheel_small",
+      "name": "Cart Wheel",
+      "cat": "Wheels",
+      "desc": "Small powered wheel. Carts and robots."
+    },
+    {
+      "id": "wheel_kart",
+      "name": "Kart Slick",
+      "cat": "Wheels",
+      "desc": "Low, wide and grippy. Go-karts!"
+    },
+    {
+      "id": "wheel_car",
+      "name": "Car Wheel",
+      "cat": "Wheels",
+      "desc": "Road wheel with a hub motor. Front wheels steer."
+    },
+    {
+      "id": "wheel_monster",
+      "name": "Monster Wheel",
+      "cat": "Wheels",
+      "desc": "Massive lugged tire. Crush everything."
+    },
+    {
+      "id": "wing_small",
+      "name": "Wing",
+      "cat": "Aero & Water",
+      "desc": "Makes lift when moving forward. Two of these and a prop = plane."
+    },
+    {
+      "id": "wing_large",
+      "name": "Big Wing",
+      "cat": "Aero & Water",
+      "desc": "Long wing for heavy lifters."
+    },
+    {
+      "id": "flap",
+      "name": "Control Flap",
+      "cat": "Aero & Water",
+      "desc": "Auto-detects its job: tail = elevator (arrows), wing tip = aileron, vertical = rudder."
+    },
+    {
+      "id": "tail_fin",
+      "name": "Tail Fin",
+      "cat": "Aero & Water",
+      "desc": "Vertical stabilizer. Keeps your plane pointing straight."
+    },
+    {
+      "id": "pontoon",
+      "name": "Pontoon",
+      "cat": "Aero & Water",
+      "desc": "Sealed float. Seaplanes and catamarans."
+    },
+    {
+      "id": "boat_hull",
+      "name": "Rowboat Hull",
+      "cat": "Aero & Water",
+      "desc": "Ready-made hull. Bolt on a motor and go."
+    },
+    {
+      "id": "balloon",
+      "name": "Balloon",
+      "cat": "Aero & Water",
+      "desc": "Pulls up with ~12 kg of lift. Stack them!"
+    },
+    {
+      "id": "driver_seat",
+      "name": "Driver Seat",
+      "cat": "Controls",
+      "desc": "Sit (E) to drive everything it's attached to."
+    },
+    {
+      "id": "bench_seat",
+      "name": "Bench Seat",
+      "cat": "Controls",
+      "desc": "Two-seater bench. Also a fine driver seat."
+    },
+    {
+      "id": "steering_wheel",
+      "name": "Steering Wheel",
+      "cat": "Controls",
+      "desc": "Turns when you steer. Pure style."
+    },
+    {
+      "id": "gyro",
+      "name": "Gyro Stabilizer",
+      "cat": "Controls",
+      "desc": "Keeps your build upright and calm."
+    },
+    {
+      "id": "headlight",
+      "name": "Headlight",
+      "cat": "Controls",
+      "desc": "Toggle with L while driving."
+    },
+    {
+      "id": "lamp",
+      "name": "Work Lamp",
+      "cat": "Controls",
+      "desc": "Always-on caged lamp."
+    },
+    {
+      "id": "horn",
+      "name": "Air Horn",
+      "cat": "Controls",
+      "desc": "H to honk. Loud."
+    },
+    {
+      "id": "battery",
+      "name": "Battery",
+      "cat": "Controls",
+      "desc": "Heavy box of volts. Good ballast."
+    },
+    {
+      "id": "fuel_tank",
+      "name": "Jerry Can",
+      "cat": "Controls",
+      "desc": "Fuel for the vibes."
+    },
+    {
+      "id": "window_frame",
+      "name": "Window",
+      "cat": "Decor",
+      "desc": "Framed window for houses and cabins."
+    },
+    {
+      "id": "door",
+      "name": "Door",
+      "cat": "Decor",
+      "desc": "Panel door. Every house needs one."
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "cat": "Decor",
+      "desc": "Furniture for your build."
+    },
+    {
+      "id": "chair",
+      "name": "Chair",
+      "cat": "Decor",
+      "desc": "Somewhere to sit and admire your work."
+    },
+    {
+      "id": "traffic_cone",
+      "name": "Traffic Cone",
+      "cat": "Decor",
+      "desc": "Mark courses. Knock them over."
+    },
+    {
+      "id": "flag",
+      "name": "Flag",
+      "cat": "Decor",
+      "desc": "Claim your creation."
+    },
+    {
+      "id": "bumper",
+      "name": "Rubber Bumper",
+      "cat": "Decor",
+      "desc": "Bouncy bumper bar."
+    },
+    {
+      "id": "spring",
+      "name": "Coil Spring",
+      "cat": "Decor",
+      "desc": "Super bouncy. Boing."
+    },
+    {
+      "id": "solar_panel",
+      "name": "Solar Panel",
+      "cat": "Decor",
+      "desc": "Roofs, satellites, eco-cars."
+    },
+    {
+      "id": "tire",
+      "name": "Old Tire",
+      "cat": "Decor",
+      "desc": "Bouncy rubber ring. Fenders, swings, barriers."
+    }
+  ],
+  "review": {
+    "summary": "Milestone 1 nails the core loop: order, build in zero-G, test in the desert. The next gains are in making precise building easier and making the tools feel great.",
+    "gaps": [
+      {
+        "title": "Snap and alignment helpers",
+        "text": "Building houses and square frames by eye in zero-G is fiddly; walls and floors drift slightly off-axis."
+      },
+      {
+        "title": "Hammer feel",
+        "text": "The hammer lacks weight: it needs a stronger impact, a little recoil and a visible nail sink."
+      },
+      {
+        "title": "Plane and boat tuning",
+        "text": "Planes stall or flip too easily and boats feel floaty; lift, drag and buoyancy need tuning."
+      },
+      {
+        "title": "UI polish",
+        "text": "The HUD, terminal and menus work but feel placeholder next to the art; there is no settings menu yet."
+      }
+    ],
+    "suggestions": [
+      {
+        "title": "Snap-grid ghost preview",
+        "text": "Show a translucent ghost of the held part snapped to a grid or to nearby edges before you let go."
+      },
+      {
+        "title": "Joint stress overlay",
+        "text": "A toggle that colours every joint green to red by load, so weak points show before a build snaps."
+      },
+      {
+        "title": "Build stats card",
+        "text": "A card with mass, part count, thrust-to-weight and top speed, ready to screenshot and share."
+      },
+      {
+        "title": "Scrapyard challenge",
+        "text": "A mode where you only get a random pile of scrap parts and must build something that finishes the track."
+      },
+      {
+        "title": "Timelapse replay",
+        "text": "Record the build and play it back as a fast timelapse, ending with the first test drive."
+      }
+    ]
+  }
+}
